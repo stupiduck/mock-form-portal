@@ -33,6 +33,17 @@ export const jobs = [
     responsibilities: ["Develop GTM plans", "Analyze market trends", "Collaborate with sales and engineering"]
   },
   {
+    id: "SWE-2026-003",
+    title: "Senior Azure Software Manager",
+    location: "Seattle, Washington, United States",
+    type: "Full-Time",
+    discipline: "Engineering",
+    posted: "March 22, 2026",
+    description: "Lead our cloud infrastructure team in building the next generation of scalable Azure services.",
+    qualifications: ["Bachelor's Degree in CS", "8+ years of engineering leadership", "Expertise in distributed systems"],
+    responsibilities: ["Manage a team of 15+ engineers", "Drive technical strategy for Azure compute", "Collaborate with executive leadership"]
+  },
+  {
     id: "DSN-2026-001",
     title: "UX Designer - Windows Next",
     location: "Redmond, Washington, United States",
