@@ -10,8 +10,14 @@ function Search() {
 
   const filteredJobs = jobs.filter(job => {
     const searchStr = `${job.title} ${job.discipline} ${job.id} ${job.location}`.toLowerCase();
-    const matchesQ = !q || searchStr.includes(q);
+    
+    // Fuzzy keyword search: all words in q must appear in the searchStr
+    const qWords = q.split(' ').filter(word => word.length > 0);
+    const matchesQ = !q || qWords.every(word => searchStr.includes(word));
+    
+    // Location matches the location field
     const matchesL = !l || job.location.toLowerCase().includes(l);
+    
     return matchesQ && matchesL;
   });
 
