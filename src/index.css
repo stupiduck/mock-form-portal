@@ -1,0 +1,37 @@
+:root {
+  --primary: #0078D4;
+  --primary-hover: #106EBE;
+  --bg-color: #FAFAFA;
+  --surface: #FFFFFF;
+  --text-main: #242424;
+  --text-muted: #616161;
+  --border: #EDEBE9;
+  --danger: #D13438;
+  --success: #107C10;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'Segoe UI Web (West European)', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  font-family: inherit;
+}
